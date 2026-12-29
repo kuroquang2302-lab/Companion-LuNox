@@ -1,22 +1,43 @@
-# LuNox: ESP32 Desktop Companion Robot
+<div align="center">
 
-![LuNox 360° 3D Turntable](docs/images/lunox_turntable.gif)
+<h1>LuNox</h1>
+<p><strong>ESP32 Desktop Companion Robot</strong></p>
+
+<img src="docs/images/lunox_turntable.gif" alt="LuNox 360° 3D Turntable" width="300" />
+
+<p>
+  <a href="cad/lunox_full_assembly.glb">3D Model</a> ·
+  <a href="cad/LuNox_V1.3_Print_Pack_17_STL.zip">17-STL Print Pack</a> ·
+  <a href="firmware">Firmware</a>
+</p>
+
+</div>
 
 Desktop companion robot built on an ESP32 DevKit with a round 1.28" TFT display, four MG90S servos, synthesized 8-bit audio, an indirect 24-LED base ring, and four mini-games. Both arms carry a fourth feedback wire from the internal potentiometer to ADC1, so pulling either arm directly controls the menu and games.
 
-[3D Model](cad/lunox_full_assembly.glb) · [17-STL Print Pack](cad/LuNox_V1.3_Print_Pack_17_STL.zip) · [Firmware](firmware)
-
 ## Procedural Face UI
 
-![Animated Expressions](docs/images/faces_anim.gif)
+<p align="center">
+  <img src="docs/images/faces_anim.gif" alt="Animated Expressions" width="640" />
+  <br />
+  <sub>Real-time procedural transitions, heart morph, two-side laser pew, and lens gleam.</sub>
+</p>
 
 All 20 expressions render live on a 240x240 GC9A01 display inside an 8-bit RGB332 sprite. No GIF or bitmap assets sit in flash. Eye geometry, eyelid slopes, blinks, gaze offsets, heart morphs, and particles are computed in real time on the ESP32.
 
-![All 20 Expressions](docs/images/faces_preview.png)
+<p align="center">
+  <img src="docs/images/faces_preview.png" alt="All 20 Expressions" width="740" />
+  <br />
+  <sub>All 20 expressions rendered on the 240x240 round display geometry.</sub>
+</p>
 
 ## Interactive Mini-Games
 
-![Animated Mini-Games](docs/images/games_anim.gif)
+<p align="center">
+  <img src="docs/images/games_anim.gif" alt="Animated Mini-Games" width="440" />
+  <br />
+  <sub>4-slice menu, Slot, Echo, Pomodoro Timer, and Pick-Two.</sub>
+</p>
 
 Pulling the left arm cycles the 4-slice menu; pulling the right arm confirms. Slot spins three reels with a bounce settle and confetti on jackpot. Pick-Two offers a choice between two mystery gifts or music and energy prompts. Echo asks you to watch an arm sequence and pull the same side back. Pomodoro Timer draws a focus countdown ring with a breathing pulse.
 
