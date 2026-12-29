@@ -1,6 +1,6 @@
 # LuNox: ESP32 Desktop Companion Robot
 
-![LuNox V1.3 3D Assembly](docs/images/lunox_hero_3d.png)
+![LuNox 360° 3D Turntable](docs/images/lunox_turntable.gif)
 
 A compact desktop companion robot powered by an ESP32, featuring a round 1.28" TFT procedural face, 4-DOF MG90S servo choreography with analog feedback gestures, synthesized 8-bit audio, an indirect 24-LED ring, and four built-in mini-games.
 
