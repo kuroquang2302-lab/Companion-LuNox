@@ -1,0 +1,46 @@
+# PlatformIO & build artifacts
+.pio/
+.vscode/
+*.bin
+*.elf
+
+# Private hardware schematics & PCB files
+KICAD/
+*.kicad_sch
+*.kicad_pcb
+*.kicad_pro
+*.kicad_prl
+*-backups/
+*.gbr
+*.drl
+*.net
+
+# Private audio & media assets
+data/
+data_private/
+audio_raw/
+*.mp3
+*.wav
+*.pcm
+*.m4a
+*.ogg
+*.aac
+*.flac
+
+# Local credentials & personal configs
+firmware/include/secrets.h
+firmware/secrets.ini
+include/secrets.h
+secrets.ini
+include/personal_script.h
+.env
+.env.*
+*.local.*
+
+# Internal working notes
+findings.md
+pinout_and_bom.md
+progress.md
+spec.md
+task_plan.md
+PUBLISHING_RULES.md
